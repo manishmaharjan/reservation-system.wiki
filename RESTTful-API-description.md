@@ -62,6 +62,8 @@ A really short version of an overview for the RESTful Web API could be:
 
 :pencil2: *Write your description here*
 
+The RESTful API we are going to implement is designed for managing room reservations at the university. This API will serve as a vital component within the university's larger ecosystem for handling academic activities and resource allocation. The main functionality it exposes is the ability to check room availability, make reservations, cancel reservations, and retrieve reservation details. While the API will handle the core operations related to room reservations, it will be integrated into various university systems, such as class scheduling, event management, and administrative tools.
+
 ---
 
 
@@ -91,6 +93,9 @@ This section is important because it outlines the concepts that you will later i
 
 :pencil2: *Write your text here and draw the diagram*
 
+The API allows users to interact with various entities such as rooms, reservations, users, and schedules. A room represents a physical space available for reservation, characterized by attributes like room number, capacity, and facilities. A reservation is associated with a particular room, user, date, and time slot. Users have profiles containing basic information and reservation history. The relationship between these entities is crucial for managing reservations effectively. For instance, a user can make multiple reservations for different rooms, and each room can have multiple reservations over time.
+
+
 ---
 
 ## API uses
@@ -108,8 +113,9 @@ Describe at least one client and one service that could use your Web API. You mu
 ---
 
 :pencil2: *Write your text here*
+A client application used by students and faculty members could utilize the Web API for booking rooms for academic purposes such as meetings, study groups, and workshops. The client application provides a user-friendly interface for browsing available rooms, selecting suitable time slots, and making reservations. It interacts with the API endpoints to retrieve room availability, create reservations, and manage existing bookings.
 
-
+Additionally, a university administrative service could also integrate the Web API into its system for managing campus resources. This service could automate processes related to room allocation, and generate reports on room usage if needed.
 
 ## Related work
 <details>
@@ -131,14 +137,15 @@ The purpose of this task is to get more familiar with what an API is. This will 
 
 :pencil2: *Write your text here*
 
+
+An API that resembles the functionality provided by ours is the "EMS Software" provided by Accruent. This API allows users to perform CRUD operations on room reservations, including checking availability, creating reservations, updating booking details, and canceling bookings. It follows a CRUD REST architecture, where each endpoint corresponds to a specific resource or action related to room reservations.
+
 ---
 
 
 ## Resources allocation
-|**Task** | **Student**|**Estimated time**|
-|:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
-|||| 
-|||| 
+|         **Task**          |                **Student**                | **Estimated time** |
+|:-------------------------:|:-----------------------------------------:|:------------------:|
+| Resarch and documentation |              Manish Maharjan              |        18hr        | 
+|                           |              Manex Sorarrain              |                    | 
+|                           |              Amael Kesteman               |                    |
