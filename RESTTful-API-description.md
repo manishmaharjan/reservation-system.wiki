@@ -147,5 +147,5 @@ An API that resembles the functionality provided by ours is the "EMS Software" p
 |         **Task**          |                **Student**                | **Estimated time** |
 |:-------------------------:|:-----------------------------------------:|:------------------:|
 | Resarch and documentation |              Manish Maharjan              |        18hr        | 
-|                           |              Manex Sorarrain              |                    | 
+|                           |              Manex Sorarrain              |        1hr            | 
 |                           |              Amael Kesteman               |                    |
