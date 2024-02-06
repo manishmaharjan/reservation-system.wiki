@@ -146,6 +146,6 @@ An API that resembles the functionality provided by ours is the "EMS Software" p
 ## Resources allocation
 |         **Task**          |                **Student**                | **Estimated time** |
 |:-------------------------:|:-----------------------------------------:|:------------------:|
-| Resarch and documentation |              Manish Maharjan              |        18hr        | 
-|                           |              Manex Sorarrain              |        1hr            | 
+| Resarch and documentation |              Manish Maharjan              |        13.5hr      | 
+|                           |              Manex Sorarrain              |        1hr         | 
 |                           |              Amael Kesteman               |                    |
