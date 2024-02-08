@@ -77,16 +77,44 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 
 ---
 
-:pencil2: *The table can have the following structure*
+:pencil2: 
+
+The database will initially have three models. The User, Room and Reservation models.
+
+Starting with the User model:
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-||||||| 
-||||||| 
-||||||| 
+| id               |   int    |                  | Unique identifier for the entity             |    Primary Key      |           |
+| username         | varchar  |                  | Username of the user                          |                     |           |
+| email            | varchar  |                  | Email address of the user                     |                     |           |
+| password         | varchar  |                  | Password of the user                          |                     |           |
 
-:pencil2: *Do not forget to include a diagram presenting the relations*
+Room model:
+|**Name**      | **Type** | **Restrictions** | **Description**                                   | **Characteristics** | **Links** |
+|:------------:|:--------:|:----------------:|:-------------------------------------------------:|:-------------------:|:---------:|
+| id           |   int    |                  | Unique identifier for the room                    |    Primary Key      |           |
+| room_name    | varchar  |                  | Name of the room                                  |                     |           |
+| capacity     |   int    |                  | Maximum capacity of the room                      |                     |           |
+| facilities   | varchar  |                  | Facilities available in the room                  |                     |           |
+
+
+Reservation model:
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+| id           |   int    |                  | Unique identifier for the reservation              |    Primary Key      |           |
+| room_id      |   int    |                  | Foreign key referencing the room table             |    Foreign Key      |  room(id) |
+| user_id      |   int    |                  | Foreign key referencing the user table             |    Foreign Key      |  user(id) |
+| date         |   date   |                  | Date of the reservation                           |                     |           |
+| start_time   |   time   |                  | Start time of the reservation                     |                     |           |
+| end_time     |   time   |                  | End time of the reservation                       |                     |           |
+
+
+
+
+:pencil2: 
+
+![Database diagram](https://github.com/manishmaharjan/reservation-system/blob/699f708a62d12b83cfa649a26f0c355053343c48/Wiki%20images%20/diagram.png)
 
 ---
 
@@ -127,7 +155,7 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 ## Resources allocation 
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
+|Designing the database| Manex |3h| 
 |||| 
 |||| 
 |||| 
