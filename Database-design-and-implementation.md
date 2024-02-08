@@ -81,40 +81,42 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 
 The database will initially have three models. The User, Room and Reservation models.
 
-Starting with the User model:
+Starting with the User model, this model will determine the user entity. 
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 | id               |   int    |                  | Unique identifier for the entity             |    Primary Key      |           |
-| username         | varchar  |                  | Username of the user                          |                     |           |
-| email            | varchar  |                  | Email address of the user                     |                     |           |
+| username         | varchar  |     UNIQUE       | Unique username of the user                          |                     |           |
+| email            | varchar  |     UNIQUE             | Email address of the user                     |                     |           |
 | password         | varchar  |                  | Password of the user                          |                     |           |
 
-Room model:
+The Room model, stores all the necessary information to represent a room.
 |**Name**      | **Type** | **Restrictions** | **Description**                                   | **Characteristics** | **Links** |
 |:------------:|:--------:|:----------------:|:-------------------------------------------------:|:-------------------:|:---------:|
 | id           |   int    |                  | Unique identifier for the room                    |    Primary Key      |           |
-| room_name    | varchar  |                  | Name of the room                                  |                     |           |
+| room_name    | varchar  |      UNIQUE      | Unique name of the room                           |                     |           |
 | capacity     |   int    |                  | Maximum capacity of the room                      |                     |           |
-| facilities   | varchar  |                  | Facilities available in the room                  |                     |           |
 
 
-Reservation model:
+
+The reservation model, stores information about the reservation, containing information from the room that was reserved and the user who reserved it. With the time information too.
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 | id           |   int    |                  | Unique identifier for the reservation              |    Primary Key      |           |
-| room_id      |   int    |                  | Foreign key referencing the room table             |    Foreign Key      |  room(id) |
+| room_id      |   int    |         UNIQUE         | Foreign key referencing the room table             |    Foreign Key      |  room(id) |
 | user_id      |   int    |                  | Foreign key referencing the user table             |    Foreign Key      |  user(id) |
-| date         |   date   |                  | Date of the reservation                           |                     |           |
-| start_time   |   time   |                  | Start time of the reservation                     |                     |           |
-| end_time     |   time   |                  | End time of the reservation                       |                     |           |
+| date         |   date   |         UNIQUE         | Date of the reservation                           |                     |           |
+| start_time   |   time   |         UNIQUE         | Start time of the reservation                     |                     |           |
+| end_time     |   time   |         UNIQUE         | End time of the reservation                       |                     |           |
 
 
+In this last table, the unique restriction ensures that no room will have more than one reservation at the same time.
 
 
 :pencil2: 
+The relationships between the models can be found here:
 
-![Database diagram](https://github.com/manishmaharjan/reservation-system/blob/699f708a62d12b83cfa649a26f0c355053343c48/Wiki%20images%20/diagram.png)
+![Database diagram](https://github.com/manishmaharjan/reservation-system/blob/dcd93e438efdc0bc39d4aaa1b392ed30b204ceec/Wiki%20images/diagram.png)
 
 ---
 
@@ -155,7 +157,7 @@ Reservation model:
 ## Resources allocation 
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|Designing the database| Manex |3h| 
+|Designing the database| Manex |5h| 
 |||| 
 |||| 
 |||| 
