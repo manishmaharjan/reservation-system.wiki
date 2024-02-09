@@ -112,6 +112,7 @@ The reservation model, stores information about the reservation, containing info
 
 In this last table, the unique restriction ensures that no room will have more than one reservation at the same time.
 
+In addition, it should be noted that we have incorporated cascade deletion functionality for the Reservation model. This ensures that upon deletion of a Room or User instance, any associated Reservation instances are automatically removed from the database.
 
 :pencil2: 
 The relationships between the models can be found here:
