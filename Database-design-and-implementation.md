@@ -85,16 +85,16 @@ Starting with the User model, this model will determine the user entity.
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-| id               |   int    |                  | Unique identifier for the entity             |    Primary Key      |           |
-| username         | varchar  |     UNIQUE       | Unique username of the user                          |                     |           |
-| email            | varchar  |     UNIQUE             | Email address of the user                     |                     |           |
+| id               |   int    |                  | Unique identifier for the entity             |    |    Primary Key             |
+| username         | varchar  |     | Unique username of the user                          |         UNIQUE                   |           |
+| email            | varchar  |     | Email address of the user                     |            UNIQUE                      |           |
 | password         | varchar  |                  | Password of the user                          |                     |           |
 
 The Room model, stores all the necessary information to represent a room.
 |**Name**      | **Type** | **Restrictions** | **Description**                                   | **Characteristics** | **Links** |
 |:------------:|:--------:|:----------------:|:-------------------------------------------------:|:-------------------:|:---------:|
-| id           |   int    |                  | Unique identifier for the room                    |    Primary Key      |           |
-| room_name    | varchar  |      UNIQUE      | Unique name of the room                           |                     |           |
+| id           |   int    |                  | Unique identifier for the room                    |          |        Primary Key   |
+| room_name    | varchar  |      | Unique name of the room                           |              UNIQUE             |           |
 | capacity     |   int    |                  | Maximum capacity of the room                      |                     |           |
 
 
@@ -102,12 +102,12 @@ The Room model, stores all the necessary information to represent a room.
 The reservation model, stores information about the reservation, containing information from the room that was reserved and the user who reserved it. With the time information too.
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-| id           |   int    |                  | Unique identifier for the reservation              |    Primary Key      |           |
-| room_id      |   int    |         UNIQUE         | Foreign key referencing the room table             |    Foreign Key      |  room(id) |
-| user_id      |   int    |                  | Foreign key referencing the user table             |    Foreign Key      |  user(id) |
-| date         |   date   |         UNIQUE         | Date of the reservation                           |                     |           |
-| start_time   |   time   |         UNIQUE         | Start time of the reservation                     |                     |           |
-| end_time     |   time   |         UNIQUE         | End time of the reservation                       |                     |           |
+| id           |   int    |                  | Unique identifier for the reservation              |          |  Primary Key         |
+| room_id      |   int    |         | Foreign key referencing the room table             |   UNIQUE                | Foreign Key room(id) |
+| user_id      |   int    |                  | Foreign key referencing the user table             |          | Foreign Key user(id) |
+| date         |   date   |         | Date of the reservation                           |         UNIQUE                     |           |
+| start_time   |   time   |         | Start time of the reservation                     |         UNIQUE                     |           |
+| end_time     |   time   |         | End time of the reservation                       |         UNIQUE                     |           |
 
 
 In this last table, the unique restriction ensures that no room will have more than one reservation at the same time.
