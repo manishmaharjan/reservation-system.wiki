@@ -158,7 +158,7 @@ The relationships between the models can be found here:
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
 |Designing the database| Manex |5h| 
-|||| 
-|||| 
+|Implementing the database|Manex|3h| 
+|Writting the documentation|Manex|1h| 
 |||| 
 |||| 
