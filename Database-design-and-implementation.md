@@ -110,7 +110,7 @@ The reservation model, stores information about the reservation, containing info
 | end_time     |   time   |         | End time of the reservation                       |         UNIQUE                     |           |
 
 
-In this last table, the unique restriction ensures that no room will have more than one reservation at the same time.
+In this last table, the unique characteristic ensures that no room will have more than one reservation at the same time, as it is composed by more than one element.
 
 In addition, it should be noted that we have incorporated cascade deletion functionality for the Reservation model. This ensures that upon deletion of a Room or User instance, any associated Reservation instances are automatically removed from the database.
 
