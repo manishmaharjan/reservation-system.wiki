@@ -240,7 +240,7 @@ Explain your authentication scheme here. Describe the authentication requirement
 |:------: |:----------:|:----------------:|
 |Adding api-key authentication| Manex| 3| 
 |Adding GetReservations resource |Manex |2| 
-|||| 
+|Implementing RegisterUser resource|Manex|1| 
 |||| 
 
 
