@@ -238,8 +238,8 @@ Explain your authentication scheme here. Describe the authentication requirement
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
+|Adding api-key authentication| Manex| 3| 
+|Adding GetReservations resource |Manex |2| 
 |||| 
 |||| 
 
