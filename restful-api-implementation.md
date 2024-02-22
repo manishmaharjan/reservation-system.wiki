@@ -54,10 +54,11 @@ A list of all resourcess. Each resource should include its URL, a short descript
 
 :pencil2: *List your resources here. You can use the table below for listing resources. You can also list unimplemented resources if you think they are worth mentioning*
 
-|  Resource name       | Resource url | Resource description | Supported Methods    | Implemented |
-|:-------------------: |:------------:|:--------------------:|:--------------------:|:-----------:|
-|Resource Name 1       |              |                      |                      |             |
-|Resource Name 2       |              |                      |                      |             |
+|  Resource name       | Resource url        | Resource description | Supported Methods    | Implemented |
+|:-------------------: |:------------:       |:--------------------:|:--------------------:|:-----------:|
+|RegisterUser          |/api/user/register/  |Registers an user with the 'username' and 'email' provided in the headers. 
+The username is not already used, and the email format is correct, the user is correctly registered and an api key is created and returned in the header 'api_key'. This will be the only time the api Key will be displayed, so the user must save it.            | POST                     |  Yes                    |             |
+|GetReservations       | /api/reservations/  |                      |                      |             |
 
 ---
 
