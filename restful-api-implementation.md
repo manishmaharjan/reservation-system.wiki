@@ -154,6 +154,12 @@ Explain briefly how your API meets REST principles. Focus specially in these thr
 
 :pencil2: *Write your text here*
 
+Our API demonstrates several key aspects of RESTful design principles:
+
+- Addressability: Resources are identified via distinct URLs, adhering to REST's primary principle. For instance, /api/user/register/ targets user registration, while /api/reservations/ focuses on reservation retrieval.
+- Uniform Interface: The API establishes a consistent interface by using JSON for resource representation and leveraging standard HTTP methods, such as POST for resource creation and GET for resource retrieval. Augmenting with PUT and DELETE methods for full CRUD (Create, Read, Update, Delete) functionality has also solidified our RESTfulness. This has helped in predictability and also simplifies API interaction.
+- Statelessness: The server remains stateless, refraining from storing client-specific state across requests. Instead, it relies on API keys within request headers for authentication and authorization. This promotes scalability and simplifies server architecture.
+
 ---
 
 ## Extras
@@ -237,11 +243,12 @@ Explain your authentication scheme here. Describe the authentication requirement
 ---
 
 ## Resources allocation
-|**Task** | **Student**|**Estimated time**|
-|:------: |:----------:|:----------------:|
-|Adding api-key authentication| Manex| 3| 
-|Adding GetReservations resource |Manex |2| 
-|Implementing RegisterUser resource|Manex|1| 
-|||| 
+|              **Task**              |   **Student**   | **Estimated time** |
+|:----------------------------------:|:---------------:|:------------------:|
+|   Adding api-key authentication    |      Manex      |         3          | 
+|  Adding GetReservations resource   |      Manex      |         2          | 
+| Implementing RegisterUser resource |      Manex      |         1          | 
+|   working on API implementation    | Manish Maharjan |        5.5         | 
+|          working on wiki           | Manish Maharjan |        3.5         | 
 
 

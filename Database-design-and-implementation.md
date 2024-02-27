@@ -156,10 +156,10 @@ The relationships between the models can be found here:
 ---
 
 ## Resources allocation 
-|**Task** | **Student**|**Estimated time**|
-|:------: |:----------:|:----------------:|
-|Designing the database| Manex |5h| 
-|Implementing the database|Manex|5h| 
-|Writting the documentation|Manex|1h| 
-|||| 
-|||| 
+|          **Task**          |   **Student**   | **Estimated time** |
+|:--------------------------:|:---------------:|:------------------:|
+|   Designing the database   |      Manex      |         5h         | 
+| Implementing the database  |      Manex      |         5h         | 
+| Writting the documentation |      Manex      |         1h         | 
+|    working on database     | Manish Maharjan |        4.5         | 
+|                            |                 |                    | 
