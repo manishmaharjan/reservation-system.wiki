@@ -56,8 +56,9 @@ A list of all resourcess. Each resource should include its URL, a short descript
 
 |  Resource name       | Resource url        | Resource description | Supported Methods    | Implemented |
 |:-------------------: |:------------:       |:--------------------:|:--------------------:|:-----------:|
-|RegisterUser          |/api/user/register/  |Registers an user with the 'username' and 'email' provided in the headers. If the username is not already used, and the email format is correct, the user will be correctly registered and an api key is created and returned in the header 'api_key'. This will be the only time the api Key will be displayed, so the user must save it.            | POST                     |  Yes                    |             |
-|GetReservations       | /api/reservations/  |                      |                      |             |
+|RegisterUser          |/api/user/register/  |Registers an user with the 'username' and 'email' provided in the headers. If the registration is done correctly an api key will be created and returned in the header 'api_key'. This will be the only time the api Key will be displayed, so the user must save it.            | POST                     |  Yes                    |             |
+|GetReservations       | /api/reservations/  | This methods returns the booked reservations from an user between the dates introduced in parameters "start_date" and "end_date". If no parameters are introduced the reservations within next year will be returned.                   |        GET               |   YES          |
+
 
 ---
 
