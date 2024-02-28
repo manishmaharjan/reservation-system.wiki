@@ -315,7 +315,7 @@ Regarding API key distribution, we plan to implement a secure process where keys
 |  Adding GetReservations resource   |      Manex      |         2          | 
 | Implementing RegisterUser resource |      Manex      |         1          | 
 | CreateReservations resource added  |      Manex      |         10         |
-| Working on the wiki                |      Manex      |         1.5        |
+| Working  on the wiki               |      Manex      |         3          |
 |   working on API implementation    | Manish Maharjan |        5.5         | 
 |          working on wiki           | Manish Maharjan |        3.5         | 
 
