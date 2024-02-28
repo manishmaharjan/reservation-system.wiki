@@ -56,10 +56,73 @@ A list of all resourcess. Each resource should include its URL, a short descript
 
 |  Resource name       | Resource url        | Resource description | Supported Methods    | Implemented |
 |:-------------------: |:------------:       |:--------------------:|:--------------------:|:-----------:|
-|RegisterUser          |/api/user/register/  |Registers an user with the 'username' and 'email' provided in the headers. If the registration is done correctly an api key will be created and returned in the header 'api_key'. This will be the only time the api Key will be displayed, so the user must save it.            | POST                     |  Yes                    |             |
-|GetReservations       | /api/reservations/  | This methods returns the booked reservations from an user between the dates introduced in parameters "start_date" and "end_date". If no parameters are introduced the reservations within next year will be returned.                   |        GET               |   YES          |
-| CreateReservation | /api/reservations/<room:room>/ | Creates a reservation with the fields "date", "start_time" and "end_time", only if there is no previous reservation during that timespan, or if the timespan meets the room requirements. | POST | YES|
+|RegisterUser          |/api/user/register/  |     Registers a new user and returns the corresponding 'Api-key'       | POST                     |  Yes                    |             |
+|GetReservations       | /api/reservations/  | Returns the booked reservations from an user with the option of doing a custom filtering.                   |        GET               |   YES          |
+| CreateReservation | /api/reservations/<room:room>/ | Creates a reservation with the provided information, only if there are no constraints violated. | POST | YES|
 |DeleteReservation  | /api/reservations/<room:room>/<int:reservation_id>/ | Deletes the reservation with the provided id. | DELETE | YES|
+
+
+* RegisterUser:
+
+Registers an user with the 'username' and 'email' provided in the headers. If the registration is done correctly, this meaning that duplicate usernames
+and email format are checked, an api key will be created and returned in the header 'api_key'. For the moment, this will be the only time the api Key 
+will be displayed, so the user must save it.
+For example, this would be an appropiate way of registering an user.
+
+`curl -X POST \
+  http://localhost:5000/api/user/register/ \
+  -H 'Content-Type: application/json' \
+  -d '{
+	"username": "User 3",
+	"email": "example3@example.com"
+}'`
+
+* GetReservations:
+
+As explained, this methods returns the booked reservations of the user that makes the request. The authentication is made via api-key, and the user has the option of filtering the reservations with the arguments "start_date" and "end_date".
+If these are not introduced the reservations within the next year will be shown.
+
+Below there is an example of how to do a proper request to this endpoint:
+
+`curl -X GET   'http:///localhost:5000/api/reservations/?start_date=2024-02-22&end_date=2024-03-01'   -H 'api-key: <actual api key>'`
+
+
+
+* CreateReservation:
+
+This endpoint needs an api authentication by an user, and the room name is needed on the <room> url parameter. 
+After this, the fields "date", "start_time" and "end_time" are needed on the body. The format for
+the date is YYYY-MM-DD and for the time HH:MM. After making a request to this endpoint with the proper body,
+a reservation will only be created if no other previous reservation interferes with the provided timespan,
+and if the provided timespan is not longer than the "max_time" attribute of room.
+Also to mention, that if the start_time time is later than the end_time, the system
+will understand that you are trying to book a reservation from today's start_time, 
+until tomorrow's end_time.
+
+Below there is an example of a proper call to this endpoint:
+
+`curl -i -X POST \
+   -H "Api-key: <actual api key>" \
+   -H "Content-Type: application/json" \
+   -d '{
+        "date": "2024-03-1",
+        "start_time": "12:00",
+        "end_time": "14:00"
+      }' \
+   'http://localhost:5000/api/reservations/Room 2/'`
+   
+* DeleteReservation:
+This endpoint also needs api key authentication, the room name will go in the 
+<room> url parameter, and the id of the reservation to be deleted will go in the <reservation_id> url parameter.
+If there is a reservation with the provided room and id, it will be deleted.
+
+Here is an example of how to do a request:
+
+`curl -i -X DELETE    -H "Api-key:<actual api key>"  
+'http:///localhost:5000/api/reservations/Room 2/4/'`
+
+
+
 
 ---
 
