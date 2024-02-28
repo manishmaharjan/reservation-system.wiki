@@ -188,7 +188,7 @@ Write a short rationale of how URL converters are used, including your thoughts 
 
 ---
 
-:pencil2: *Write your text here*
+:pencil2: We chose to employ a URL converter for the 'room' parameter in routes like /api/reservations/<room:room>, enhancing implementation clarity and readability. On the other hand, for parameters such as 'reservation_id' in routes like /api/reservations/<room:room>/<int:reservation_id>/, we abstained from using a converter as it would introduce unnecessary complexity and offer minimal benefit to the codebase, potentially compromising efficiency.
 
 ---
 
@@ -239,7 +239,9 @@ Explain your authentication scheme here. Describe the authentication requirement
 
 ---
 
-:pencil2: *Write your text here*
+:pencil2: Our authentication scheme is designed around the use of API keys for secure access to our resources. Each resource in our API is protected by API key authentication, except for the registration method, which is open to all users. Admin privileges are assigned via API keys, providing elevated access to certain functionalities within the API. This decision ensures strict access control and prevents unauthorized access to sensitive data and operations.
+
+Regarding API key distribution, we plan to implement a secure process where keys are generated for authenticated users upon registration or account creation. Additionally, an endpoint will be provided for users to request API keys after identity verification. Users will have the ability to manage their API keys through dedicated endpoints, including actions such as key generation, revocation, and viewing usage statistics. This approach aims to balance security with user convenience, ensuring that only authorized users with valid API keys can access protected resources while providing administrators with the necessary tools to manage access effectively.
 
 ---
 
@@ -249,6 +251,8 @@ Explain your authentication scheme here. Describe the authentication requirement
 |   Adding api-key authentication    |      Manex      |         3          | 
 |  Adding GetReservations resource   |      Manex      |         2          | 
 | Implementing RegisterUser resource |      Manex      |         1          | 
+| CreateReservations resource added  |      Manex      |         10         |
+| Working on the wiki                |      Manex      |         1.5        |
 |   working on API implementation    | Manish Maharjan |        5.5         | 
 |          working on wiki           | Manish Maharjan |        3.5         | 
 
