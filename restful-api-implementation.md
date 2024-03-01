@@ -319,6 +319,6 @@ Regarding API key distribution, we plan to implement a secure process where keys
 | Implement url converter            |      Manex      |         0.5        |
 |   working on API implementation    | Manish Maharjan |        5.5         | 
 |          working on wiki           | Manish Maharjan |        3.5         | 
-|          Testing part              |      Amaël      |        3           |
+|          Testing part              |      Amaël      |        5           |
 
 
