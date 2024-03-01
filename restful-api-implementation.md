@@ -309,16 +309,20 @@ Regarding API key distribution, we plan to implement a secure process where keys
 ---
 
 ## Resources allocation
-|              **Task**              |   **Student**   | **Estimated time** |
-|:----------------------------------:|:---------------:|:------------------:|
-|   Adding api-key authentication    |      Manex      |         3          | 
-|  Adding GetReservations resource   |      Manex      |         2          | 
-| Implementing RegisterUser resource |      Manex      |         1          | 
-| CreateReservations resource added  |      Manex      |         10         |
-| Working  on the wiki               |      Manex      |         3          |
-| Implement url converter            |      Manex      |         0.5        |
-|   working on API implementation    | Manish Maharjan |        5.5         | 
-|          working on wiki           | Manish Maharjan |        3.5         | 
-|          Testing part              |      Amaël      |        5           |
+|                **Task**                |   **Student**   | **Estimated time** |
+|:--------------------------------------:|:---------------:|:------------------:|
+|     Adding api-key authentication      |      Manex      |         3          | 
+|    Adding GetReservations resource     |      Manex      |         2          | 
+|   Implementing RegisterUser resource   |      Manex      |         1          | 
+|   CreateReservations resource added    |      Manex      |         10         |
+|          Working  on the wiki          |      Manex      |         3          |
+|        Implement url converter         |      Manex      |        0.5         |
+| working on API implementation FOR CRUD | Manish Maharjan |        5.5         | 
+|        working on wiki for REST        | Manish Maharjan |        3.5         | 
+|      Debugging API implementation      | Manish Maharjan |        5.5         | 
+|     working on code documentation      | Manish Maharjan |        4.5         | 
+|           working on pylint            | Manish Maharjan |        5.5         | 
+|   re-writting code and code cleanup    | Manish Maharjan |        3.5         | 
+|              Testing part              |      Amaël      |         5          |
 
 
