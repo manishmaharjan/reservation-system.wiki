@@ -66,7 +66,9 @@ The Room Reservation System (RRS) is a website that helps students book rooms fo
 Goals of the Application:
 
 Make Booking Rooms Easier: The main goal of the RRS is to make it simple for students to book rooms for their activities. It helps them use the rooms available in their school efficiently and avoid double-booking.
+
 Simplify the Reservation Process: The RRS wants to make it easy for students to reserve rooms. It has a website that's easy to use, so students can quickly find and book rooms for their study sessions or club meetings.
+
 Help Students Work Together: By having a central place for room reservations, the RRS makes it easier for students to plan activities together. Everyone can see which rooms are available and avoid scheduling conflicts.
 
 Functionality Provided by the RESTful API:
