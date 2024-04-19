@@ -59,7 +59,24 @@ You must provide a description of the application. You must clarify which are th
 </details>
 
 ---
-:pencil2: *Write here your application description*
+Application Description: Room Reservation System
+
+The Room Reservation System (RRS) is a website that helps students book rooms for study groups, club meetings, or other activities. It's like an online tool that makes it easy for students to find available rooms, reserve them, and keep track of their bookings.
+
+Goals of the Application:
+
+Make Booking Rooms Easier: The main goal of the RRS is to make it simple for students to book rooms for their activities. It helps them use the rooms available in their school efficiently and avoid double-booking.
+Simplify the Reservation Process: The RRS wants to make it easy for students to reserve rooms. It has a website that's easy to use, so students can quickly find and book rooms for their study sessions or club meetings.
+Help Students Work Together: By having a central place for room reservations, the RRS makes it easier for students to plan activities together. Everyone can see which rooms are available and avoid scheduling conflicts.
+Functionality Provided by the RESTful API:
+
+The RRS uses a special system called a RESTful API to communicate with its servers. This system helps the website do things like:
+
+Find Available Rooms: Students can search for rooms based on when they need them, how big they are, and what facilities they have.
+Book Rooms: Students can reserve rooms for specific times and activities, like study sessions or club meetings.
+Manage Reservations: Students can see their existing bookings and change or cancel them if needed.
+Room Information: The website shows details about each room, like how many people it can fit and what equipment it has.
+Security: The API makes sure only students with the right permissions can access the system and book rooms.
 
 ---
 
