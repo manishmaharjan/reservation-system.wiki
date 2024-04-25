@@ -263,8 +263,8 @@ Provide a diagram that shows how the service communicates with other parts in th
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
+| Working on wiki|Amaël Kesteman| 1 hour     | 
+| Client Description         |Amaël Kesteman|3 hours| 
 |||| 
 |||| 
 |||| 
