@@ -104,7 +104,6 @@ Provide a use case diagram of your application. For each case, specify which is 
 ---
 
 ![](https://github.com/amaelkesteman/Image/blob/main/case_diagram.png)
-:pencil2: *Draw your diagram here including a discussion of use cases*
 
 ---
 
