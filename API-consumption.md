@@ -202,7 +202,39 @@ You must provide a description of the service. You must clarify which are the go
 
 ---
 
-:pencil2: *Write your description here*
+Reduced User Workload:
+
+Automating the reservation process significantly reduces the burden on users, sparing them from the repetitive task of manually reserving each week.
+
+Eliminating the need for users to remember to book at regular intervals enhances user convenience and improves the overall user experience.
+
+Preventing Forgetfulness:
+
+Users may forget to reserve on time due to various reasons such as being busy or distracted. Automatic reservation ensures that desired time slots are 
+
+secured without relying on user intervention, thus preventing missed reservations.
+
+Resource Optimization:
+
+By automatically reserving rooms, the service helps optimize resource utilization by ensuring that time slots are utilized efficiently and that there are 
+
+minimal instances of unused slots or reservation conflicts.
+
+This optimization extends to other resources such as equipment, where automatic reservation helps in their efficient allocation.
+
+Reduced Human Errors:
+
+Manual input errors are a common occurrence when users directly interact with the API for reservations.
+
+Implementing an automatic reservation service minimizes the risk of such errors, ensuring that bookings are accurate and free from mistakes.
+
+API Complexity:
+
+Direct API usage can be daunting for non-technical users, potentially leading to usability issues and errors.
+
+Implementing an auxiliary service like Weekly Automatic Reservation simplifies the reservation process for users by abstracting away the complexity of 
+
+direct API interaction, making it more accessible and user-friendly.
 
 ---
 
