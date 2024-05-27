@@ -185,7 +185,7 @@ For all resources you must cover:
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
+|Working on the Swagger api documentation|Manish Maharjan|15.5hrs| 
+|Debugging technicalities with the API and documentation|Manish Maharjan|8hrs| 
 |||| 
 |||| 
