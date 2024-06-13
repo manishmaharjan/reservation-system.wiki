@@ -370,7 +370,7 @@ Regarding API key distribution, we plan to implement a secure process where keys
 |           working on pylint            | Manish Maharjan |        5.5         | 
 |   re-writting code and code cleanup    | Manish Maharjan |        3.5         | 
 |              Testing part              |      Amaël      |         5          |
-| All code re-implementation             |    Manex        |         10         |
+| All code re-implementation             |    Manex        |         12         |
 | Re writing the wiki                    |    Manex        |   1.5              |
 
 
