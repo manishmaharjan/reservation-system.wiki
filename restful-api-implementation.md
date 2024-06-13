@@ -60,6 +60,7 @@ A list of all resourcess. Each resource should include its URL, a short descript
 |User |	/api/users/\<userId\>/	| Endpoint to retrieve, update, or delete a specific user	|GET, PUT, DELETE |	YES|
 |ReservationCollection |	/api/users/\<userId\>/reservations/	| Endpoint to create a new reservation and list all reservations for a user	|GET, POST |	YES|
 |Reservation |	/api/users/\<userId\>/reservations/\<reservationId\>/	| Endpoint to retrieve, update, or delete a specific reservation	|GET, PUT, DELETE |	YES|
+| RoomsAvailable | /api/rooms_available/ | Endpoint to retrieve the available rooms in specific time and date. | GET | YES| 
 
 * UserCollection:
 
@@ -129,6 +130,42 @@ For example, to update a reservation:
         "room_id": 3
       }' \
    'http://localhost:5000/api/<userId>/reservations/<reservationId>/'`
+
+* RoomsAvailable:
+
+Retrieve available rooms based on the date, time, and optional duration of the reservation. It is implemented in the "RoomsAvailable" class.
+
+This resource checks the availability of rooms for a specified date and time, with an optional duration parameter. If the duration is not provided, the maximum reservation time for each room will be used as the default duration. The results will only include rooms that are available for the entire specified duration.
+
+For example, to check available rooms:
+
+`curl -i -X GET \ -H "Content-Type: application/json" \ 'http://localhost:5000/api/rooms_available/?date=2024-06-30&time=14:00&duration=120'`
+
+Query Parameters:
+
+       - date: Date in YYYY-MM-DD format (required)
+       - time: Time in HH:MM format (required)
+       - duration: Optional duration of the reservation in minutes
+
+ `{
+    "date": "2024-06-30",
+    "time": "14:00",
+    "available_rooms": [
+        {
+            "id": 4,
+            "room_name": "Conference room 1",
+            "capacity": 9,
+            "max_time": 120
+        },
+        {
+            "id": 7,
+            "room_name": "Meeting room A",
+            "capacity": 12,
+            "max_time": 90
+        }
+    ]
+}`
+
 
 
 
