@@ -56,70 +56,79 @@ A list of all resourcess. Each resource should include its URL, a short descript
 
 |  Resource name       | Resource url        | Resource description | Supported Methods    | Implemented |
 |:-------------------: |:------------:       |:--------------------:|:--------------------:|:-----------:|
-|RegisterUser          |/api/user/register/  |     Registers a new user and returns the corresponding 'Api-key'       | POST                     |  Yes                    |             |
-|GetReservations       | /api/reservations/  | Returns the booked reservations from an user with the option of doing a custom filtering.                   |        GET               |   YES          |
-| CreateReservation | /api/reservations/<room:room>/ | Creates a reservation with the provided information, only if there are no constraints violated. | POST | YES|
-|DeleteReservation  | /api/reservations/<room:room>/<int:reservation_id>/ | Deletes the reservation with the provided id. | DELETE | YES|
+|UserCollection |	/api/users/	| Endpoint to create a new user and list all users	|GET, POST |	YES|
+|User |	/api/users/\<userId\>/	| Endpoint to retrieve, update, or delete a specific user	|GET, PUT, DELETE |	YES|
+|ReservationCollection |	/api/\<userId\>/reservations/	| Endpoint to create a new reservation and list all reservations for a user	|GET, POST |	YES|
+|Reservation |	/api/\<userId\>/reservations/\<reservationId\>/	| Endpoint to retrieve, update, or delete a specific reservation	|GET, PUT, DELETE |	YES|
 
+* UserCollection:
 
-* RegisterUser:
+Create a new user and list all users. It is implemented in the "UserCollection" class.
+ 
+Registers a new user with the 'username' and 'email' provided in the request body. If the registration is successful (checks for duplicate usernames and valid email format), an API key will be created and returned in the header 'Api-key'. This API key should be saved by the user for future use. In the case of listing all the users, an admin API key has to be in the header 'Api-key'.
 
-Registers an user with the 'username' and 'email' provided in the headers. If the registration is done correctly, this meaning that duplicate usernames
-and email format are checked, an api key will be created and returned in the header 'api_key'. For the moment, this will be the only time the api Key 
-will be displayed, so the user must save it.
-For example, this would be an appropiate way of registering an user.
+For example, to register a user:
+
 
 `curl -X POST \
-  http://localhost:5000/api/user/register/ \
+  http://localhost:5000/api/users/ \
   -H 'Content-Type: application/json' \
   -d '{
-	"username": "User 3",
-	"email": "example3@example.com"
-}'`
+    "username": "User3",
+    "email": "example3@example.com"
+}' `
 
-* GetReservations:
+* User:
 
-As explained, this methods returns the booked reservations of the user that makes the request. The authentication is made via api-key, and the user has the option of filtering the reservations with the arguments "start_date" and "end_date".
-If these are not introduced the reservations within the next year will be shown.
+Retrieve, update, or delete a specific user. It is implemented in the "UserId" class.
 
-Below there is an example of how to do a proper request to this endpoint:
+Retrieves, updates, or deletes the details of a specific user identified by \<userId\>. Requires authentication via an API key passed in the 'Api-key' header.
 
-`curl -X GET   'http:///localhost:5000/api/reservations/?start_date=2024-02-22&end_date=2024-03-01'   -H 'api-key: <actual api key>'`
+For example, to retrieve a user:
 
+`curl -X GET \
+  http://localhost:5000/api/users/<userId>/ \
+  -H 'Api-key: <actual api key>'`
 
+* ReservationCollection:
 
-* CreateReservation:
+Create a new reservation and list all reservations for a user. It is implemented in the "ReservationCollection" class.
 
-This endpoint needs an api authentication by an user, and the room name is needed on the <room> url parameter. 
-After this, the fields "date", "start_time" and "end_time" are needed on the body. The format for
-the date is YYYY-MM-DD and for the time HH:MM. After making a request to this endpoint with the proper body,
-a reservation will only be created if no other previous reservation interferes with the provided timespan,
-and if the provided timespan is not longer than the "max_time" attribute of room.
-Also to mention, that if the start_time time is later than the end_time, the system
-will understand that you are trying to book a reservation from today's start_time, 
-until tomorrow's end_time.
+Creates a new reservation with the provided information (date, start time, end time, room ID) and lists all reservations for a specific user identified by \<userId\>. Authentication is required via an API key passed in the 'Api-key' header.
 
-Below there is an example of a proper call to this endpoint:
+For example, to create a reservation:
+
 
 `curl -i -X POST \
    -H "Api-key: <actual api key>" \
    -H "Content-Type: application/json" \
    -d '{
-        "date": "2024-03-1",
+        "date": "2024-03-01",
         "start_time": "12:00",
-        "end_time": "14:00"
+        "end_time": "14:00",
+        "room_id": 2
       }' \
-   'http://localhost:5000/api/reservations/Room 2/'`
-   
-* DeleteReservation:
-This endpoint also needs api key authentication, the room name will go in the 
-<room> url parameter, and the id of the reservation to be deleted will go in the <reservation_id> url parameter.
-If there is a reservation with the provided room and id, it will be deleted.
+   'http://localhost:5000/api/<userId>/reservations/'`
 
-Here is an example of how to do a request:
+* Reservation:
 
-`curl -i -X DELETE    -H "Api-key:<actual api key>"  
-'http:///localhost:5000/api/reservations/Room 2/4/'`
+Retrieve, update, or delete a specific reservation. It is implemented in the "ReservationId" class.
+
+Retrieves, updates, or deletes the details of a specific reservation identified by \<reservationId\> for a user identified by \<userId\>. Requires authentication via an API key passed in the 'Api-key' header.
+
+For example, to update a reservation:
+
+
+`curl -i -X PUT \
+   -H "Api-key: <actual api key>" \
+   -H "Content-Type: application/json" \
+   -d '{
+        "date": "2024-03-02",
+        "start_time": "10:00",
+        "end_time": "12:00",
+        "room_id": 3
+      }' \
+   'http://localhost:5000/api/<userId>/reservations/<reservationId>/'`
 
 
 
@@ -324,5 +333,7 @@ Regarding API key distribution, we plan to implement a secure process where keys
 |           working on pylint            | Manish Maharjan |        5.5         | 
 |   re-writting code and code cleanup    | Manish Maharjan |        3.5         | 
 |              Testing part              |      Amaël      |         5          |
+| All code re-implementation             |    Manex        |         10         |
+| Re writing the wiki                    |    Manex        |   1.5              |
 
 
