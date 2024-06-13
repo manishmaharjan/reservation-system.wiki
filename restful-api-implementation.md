@@ -58,8 +58,8 @@ A list of all resourcess. Each resource should include its URL, a short descript
 |:-------------------: |:------------:       |:--------------------:|:--------------------:|:-----------:|
 |UserCollection |	/api/users/	| Endpoint to create a new user and list all users	|GET, POST |	YES|
 |User |	/api/users/\<userId\>/	| Endpoint to retrieve, update, or delete a specific user	|GET, PUT, DELETE |	YES|
-|ReservationCollection |	/api/\<userId\>/reservations/	| Endpoint to create a new reservation and list all reservations for a user	|GET, POST |	YES|
-|Reservation |	/api/\<userId\>/reservations/\<reservationId\>/	| Endpoint to retrieve, update, or delete a specific reservation	|GET, PUT, DELETE |	YES|
+|ReservationCollection |	/api/users/\<userId\>/reservations/	| Endpoint to create a new reservation and list all reservations for a user	|GET, POST |	YES|
+|Reservation |	/api/users/\<userId\>/reservations/\<reservationId\>/	| Endpoint to retrieve, update, or delete a specific reservation	|GET, PUT, DELETE |	YES|
 
 * UserCollection:
 
