@@ -105,9 +105,8 @@ The reservation model, stores information about the reservation, containing info
 | id           |   int    |     not nullable             | Unique identifier for the reservation              |          |  Primary Key         |
 | room_id      |   int    |    not nullable     | Foreign key referencing the room table             |   UNIQUE                | Foreign Key room(id) |
 | user_id      |   int    |  not nullable                 | Foreign key referencing the user table             |          | Foreign Key user(id) |
-| date         |   date   |    not nullable     | Date of the reservation                           |         UNIQUE                     |           |
-| start_time   |   time   |   not nullable      | Start time of the reservation                     |         UNIQUE                     |           |
-| end_time     |   time   |  not nullable         | End time of the reservation                       |         UNIQUE                     |           |
+| start_time   |   datetime   |   not nullable      | Start date and time of the reservation                     |         UNIQUE                     |           |
+| end_time     |   datetime   |  not nullable         | End date and time of the reservation                       |         UNIQUE                     |           |
 
 
 In this last table, the unique characteristic ensures that no room will have more than one reservation at the same time, as it is composed by more than one element.
@@ -158,7 +157,7 @@ The relationships between the models can be found here:
 ## Resources allocation 
 |          **Task**          |   **Student**   | **Estimated time** |
 |:--------------------------:|:---------------:|:------------------:|
-|   Designing the database   |      Manex      |         5h         | 
+|   Designing the database   |      Manex      |         8h         | 
 | Implementing the database  |      Manex      |         5h         | 
 | Writting the documentation |      Manex      |         1h         | 
 |    working on database     | Manish Maharjan |        4.5         | 
