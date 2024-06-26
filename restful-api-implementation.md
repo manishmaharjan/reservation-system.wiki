@@ -66,7 +66,7 @@ A list of all resourcess. Each resource should include its URL, a short descript
 
 Create a new user and list all users. It is implemented in the "UserCollection" class.
  
-Registers a new user with the 'username' and 'email' provided in the request body. If the registration is successful (checks for duplicate usernames and valid email format), an API key will be created and returned in the header 'Api-key'. This API key should be saved by the user for future use. In the case of listing all the users, an admin API key has to be in the header 'Api-key'.
+Registers a new user with the 'username' and 'email' provided in the request body. If the registration is successful (checks for duplicate usernames and valid email format), an API key will be created and returned in the header 'Api-key', the id of the newly created user will be in the "user_id" header. This API key should be saved by the user for future use. In the case of listing all the users, an admin API key has to be in the header 'Api-key'.
 
 For example, to register a user:
 
