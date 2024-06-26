@@ -187,5 +187,5 @@ For all resources you must cover:
 |:------: |:----------:|:----------------:|
 |Working on the Swagger api documentation|Manish Maharjan|15.5hrs| 
 |Debugging technicalities with the API and documentation|Manish Maharjan|8hrs| 
-|||| 
-|||| 
+|Create the client| Manex| 5hrs| 
+|Create the command line interface| Manex| 5hrs| 
