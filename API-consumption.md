@@ -180,6 +180,7 @@ Draw the screen workflow of your client (which are the possible screens that you
 :pencil2: *Implement your client and include a few screenshots of the final version of the client to show that meets the requirements*
 
 ---
+![Screenshot from 2024-06-30 18-17-49](https://github.com/manishmaharjan/reservation-system/assets/98772019/72118313-abeb-4275-9012-c8b060f185d7)
 
 
 # Auxiliary Service
