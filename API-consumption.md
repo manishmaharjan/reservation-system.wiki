@@ -309,6 +309,6 @@ Provide a diagram that shows how the service communicates with other parts in th
 |:------: |:----------:|:----------------:|
 | Working on wiki|Amaël Kesteman| 1 hour     | 
 | Client Description         |Amaël Kesteman|3 hours| 
-|||| 
-|||| 
+|Design and implement the tests| Manex | 12hours| 
+|Design and implement the client| Manex| 10hours| 
 |||| 
