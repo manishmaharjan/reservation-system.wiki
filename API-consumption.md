@@ -180,7 +180,19 @@ Draw the screen workflow of your client (which are the possible screens that you
 :pencil2: *Implement your client and include a few screenshots of the final version of the client to show that meets the requirements*
 
 ---
+
+This is the help page that shows up when running the CLI.
+
 ![Screenshot from 2024-06-30 18-17-49](https://github.com/manishmaharjan/reservation-system/assets/98772019/72118313-abeb-4275-9012-c8b060f185d7)
+
+The following screenshots show the process of creating a new user, booking a reservation and then deleting it, everything from the CLI.
+
+![Screenshot from 2024-06-30 18-49-53](https://github.com/manishmaharjan/reservation-system/assets/98772019/3c91edbd-290a-459b-ac80-4cd9319556df)
+
+![Screenshot from 2024-06-30 18-50-04](https://github.com/manishmaharjan/reservation-system/assets/98772019/e02d749d-130d-46c9-9022-7dfd19732562)
+
+
+
 
 
 # Auxiliary Service
