@@ -189,3 +189,4 @@ For all resources you must cover:
 |Debugging technicalities with the API and documentation|Manish Maharjan|8hrs| 
 |Create the client| Manex| 5hrs| 
 |Create the command line interface| Manex| 5hrs| 
+|pylint| Manish Maharjan| 7.5hrs| 
