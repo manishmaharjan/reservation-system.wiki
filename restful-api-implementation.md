@@ -372,5 +372,6 @@ Regarding API key distribution, we plan to implement a secure process where keys
 |              Testing part              |      Amaël      |         5          |
 | All code re-implementation             |    Manex        |         12         |
 | Re writing the wiki                    |    Manex        |   1.5              |
+| Test coverage                     |    Manish Maharjan        |   8.5              |
 
 
